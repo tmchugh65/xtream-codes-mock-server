@@ -1,28 +1,22 @@
-{
-  "movies": [
-    {
-      "id": 1001,
-      "name": "The Mule",
-      "title": "The Mule (2018)",
-      "year": "2018",
-      "category_id": "1",
-      "category_name": "Movies",
-      "container_extension": "mp4",
-      "stream_url": "https://vault88291.b-cdn.net/Movies/The%20Mule%20(2018)/The%20Mule%20(2018).mp4",
-      "stream_icon": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oeZh4hF2h2eF3H3z4R4Z4Y4X4W4.jpg",
-      "backdrop_path": [
-        "https://image.tmdb.org/t/p/w1280/sAtoMqDVhNDQBc3QJL3RF6hlhGq.jpg"
-      ],
-      "plot": "Earl Stone, a man in his 80s who is broke, alone, and facing foreclosure of his business, is offered a job that simply requires him to drive. Easy enough, but, unbeknownst to Earl, he has just signed on as a drug courier for a Mexican cartel.",
-      "cast": "Clint Eastwood, Bradley Cooper, Laurence Fishburne, Michael Peña, Dianne Wiest",
-      "director": "Clint Eastwood",
-      "genre": "Crime, Drama, Thriller",
-      "release_date": "2018-12-14",
-      "duration": "01:56:00",
-      "duration_secs": 6960,
-      "rating": "7.0"
-    }
-  ],
-  "series": [],
-  "live": []
-}
+[
+  {
+    "type": "movie",
+    "slug": "the-mule-2018",
+    "title": "The Mule (2018)",
+    "category_id": "1",
+    "stream_id": 1001,
+    "container_extension": "mp4",
+    "stream_url": "https://vault88291.b-cdn.net/Movies/The%20Mule%20(2018)/The%20Mule%20(2018).mp4",
+    "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oeZh4hF2h2eF3H3z4R4Z4Y4X4W4.jpg",
+    "backdrop_path": [
+      "https://image.tmdb.org/t/p/w1280/sAtoMqDVhNDQBc3QJL3RF6hlhGq.jpg"
+    ],
+    "plot": "Earl Stone, a man in his 80s who is broke, alone, and facing foreclosure of his business, is offered a job that simply requires him to drive. Easy enough, but, unbeknownst to Earl, he has just signed on as a drug courier for a Mexican cartel.",
+    "cast": "Clint Eastwood, Bradley Cooper, Laurence Fishburne, Michael Peña, Dianne Wiest",
+    "director": "Clint Eastwood",
+    "genre": "Crime, Drama, Thriller",
+    "release_date": "2018-12-14",
+    "rating": "7.0",
+    "duration": 6960
+  }
+]
