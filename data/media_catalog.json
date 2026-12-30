@@ -12,7 +12,7 @@
       "https://image.tmdb.org/t/p/original/h51DdjaDD2aPu1fLHsmpJaaJinS.jpg"
     ],
     "plot": "Earl Stone, a man in his 80s who is broke, alone, and facing foreclosure of his business, is offered a job that simply requires him to drive. Easy enough, but, unbeknownst to Earl, he has just signed on as a drug courier for a Mexican cartel.",
-    "cast": "Clint Eastwood, Bradley Cooper, Laurence Fishburne, Michael Pe\u00f1a, Dianne Wiest",
+    "cast": "Clint Eastwood, Bradley Cooper, Laurence Fishburne, Michael Peña, Dianne Wiest",
     "director": "Clint Eastwood",
     "genre": "Crime, Drama, Thriller",
     "release_date": "2018-12-14",
@@ -71,7 +71,8 @@
     "episode_num": 1,
     "container_extension": "mkv",
     "stream_url": "https://vault88291.b-cdn.net/TV%20Shows/Harry%20Potter/Season%2001/Harry%20Potter%20-%20S01E01.mkv",
-    "cover": "https://image.tmdb.org/t/p/original/67E2WjCOlNkwN8WPFLCY7vvFacY.jpg",
+    "cover": "https://media.themoviedb.org/t/p/w454_and_h254_face/67E2WjCOlNkwN8WPFLCY7vvFacY.jpg",
+    "series_cover": "https://image.tmdb.org/t/p/original/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop_path": [
       "https://image.tmdb.org/t/p/original/d3f8x2dBuKu771enttzDMT5PyfE.jpg"
     ],
@@ -94,7 +95,8 @@
     "episode_num": 2,
     "container_extension": "mkv",
     "stream_url": "https://vault88291.b-cdn.net/TV%20Shows/Harry%20Potter/Season%2001/Harry%20Potter%20-%20S01E02.mkv",
-    "cover": "https://image.tmdb.org/t/p/w500/8EleEJBILcFlEdNMoxZVWeTluET.jpg",
+    "cover": "https://media.themoviedb.org/t/p/w454_and_h254_face/8EleEJBILcFlEdNMoxZVWeTluET.jpg",
+    "series_cover": "https://image.tmdb.org/t/p/original/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop_path": [
       "https://image.tmdb.org/t/p/original/d3f8x2dBuKu771enttzDMT5PyfE.jpg"
     ],
