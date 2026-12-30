@@ -67,7 +67,7 @@ Object.entries(seriesGroups).forEach(([seriesName, episodes], idx) => {
     series_id: seriesId,
     name: seriesName,
     category_id: '2',
-    cover: first.cover || '',
+    cover: first.series_cover || first.cover || '',
     backdrop_path: first.backdrop_path || [],
     genre: first.genre || 'TV Shows',
     plot: first.plot || '',
