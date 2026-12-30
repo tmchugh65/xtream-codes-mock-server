@@ -2,120 +2,16 @@
   {
     "num": 1,
     "series_id": 3001,
-    "name": "Nature & Comedy Collection",
-    "category_id": "1",
-    "cover": "/artwork/big-buck-bunny-cover.jpg",
-    "backdrop_path": [
-      "/artwork/big-buck-bunny-backdrop.jpg"
-    ],
-    "genre": "Nature & Comedy",
-    "plot": "A curated collection of openly licensed films and videos, presented as episodes for the demo library.",
-    "language": "zxx",
-    "episode_run_time": "10"
-  },
-  {
-    "num": 2,
-    "series_id": 3002,
-    "name": "Fantasy Adventures Collection",
+    "name": "Harry Potter",
     "category_id": "2",
-    "cover": "/artwork/sintel-cover.jpg",
+    "cover": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop_path": [
-      "/artwork/sintel-backdrop.jpg",
-      "/artwork/cosmos-laundromat-backdrop.jpg",
-      "/artwork/spring-backdrop.jpg"
+      "https://image.tmdb.org/t/p/original/d3f8x2dBuKu771enttzDMT5PyfE.jpg"
     ],
-    "genre": "Fantasy Adventures",
-    "plot": "A curated collection of openly licensed films and videos, presented as episodes for the demo library.",
-    "language": "mul",
-    "episode_run_time": "12"
-  },
-  {
-    "num": 3,
-    "series_id": 3003,
-    "name": "Science Fiction Collection",
-    "category_id": "3",
-    "cover": "/artwork/elephants-dream-cover.jpg",
-    "backdrop_path": [
-      "/artwork/elephants-dream-backdrop.jpg",
-      "/artwork/tears-of-steel-backdrop.jpg",
-      "/artwork/charge-backdrop.jpg",
-      "/artwork/singularity-backdrop.jpg"
-    ],
-    "genre": "Science Fiction",
-    "plot": "A curated collection of openly licensed films and videos, presented as episodes for the demo library.",
-    "language": "mul",
-    "episode_run_time": "9"
-  },
-  {
-    "num": 4,
-    "series_id": 3004,
-    "name": "Animated Shorts Collection",
-    "category_id": "4",
-    "cover": "/artwork/glass-half-cover.jpg",
-    "backdrop_path": [
-      "/artwork/glass-half-backdrop.jpg",
-      "/artwork/coffee-run-backdrop.jpg",
-      "/artwork/wing-it-backdrop.jpg",
-      "/artwork/sprite-fright-backdrop.jpg"
-    ],
-    "genre": "Animated Shorts",
-    "plot": "A curated collection of openly licensed films and videos, presented as episodes for the demo library.",
-    "language": "mul",
-    "episode_run_time": "5"
-  },
-  {
-    "num": 5,
-    "series_id": 3005,
-    "name": "Behind the Open Movies",
-    "category_id": "5",
-    "cover": "/artwork/making-of-sintel-cover.jpg",
-    "backdrop_path": [
-      "/artwork/making-of-sintel-backdrop.jpg"
-    ],
-    "genre": "Behind the Scenes",
-    "plot": "A curated collection of openly licensed films and videos, presented as episodes for the demo library.",
-    "language": "en",
-    "episode_run_time": "58"
-  },
-  {
-    "num": 6,
-    "series_id": 3006,
-    "name": "Europe to the Stars",
-    "category_id": "6",
-    "cover": "/artwork/esocast41a-cover.jpg",
-    "backdrop_path": [
-      "/artwork/esocast41a-backdrop.jpg",
-      "/artwork/esocast42a-backdrop.jpg",
-      "/artwork/esocast43a-backdrop.jpg",
-      "/artwork/esocast44a-backdrop.jpg",
-      "/artwork/esocast45a-backdrop.jpg",
-      "/artwork/esocast46a-backdrop.jpg",
-      "/artwork/esocast47a-backdrop.jpg",
-      "/artwork/esocast48a-backdrop.jpg"
-    ],
-    "genre": "ESO Astronomy",
-    "plot": "Eight English-language chapters about exploring the southern sky, from ESO.",
-    "language": "en",
-    "episode_run_time": "9"
-  },
-  {
-    "num": 7,
-    "series_id": 3007,
-    "name": "Hubblecast",
-    "category_id": "7",
-    "cover": "/artwork/heic1808a-cover.jpg",
-    "backdrop_path": [
-      "/artwork/heic1808a-backdrop.jpg",
-      "/artwork/heic2007a-backdrop.jpg",
-      "/artwork/hubblecast20a-backdrop.jpg",
-      "/artwork/heic0912a-backdrop.jpg",
-      "/artwork/hubblecast78a-backdrop.jpg",
-      "/artwork/hubblecast79a-backdrop.jpg",
-      "/artwork/hubblecast81a-backdrop.jpg"
-    ],
-    "genre": "Hubble Discoveries",
-    "plot": "Selected English-language Hubblecast episodes about discoveries and technology.",
-    "language": "en",
-    "episode_run_time": "9"
+    "genre": "Sci-Fi & Fantasy, Action & Adventure",
+    "plot": "Ten years after being placed with his relatives as a baby, Harry gets a mysterious letter containing an astonishing revelation.",
+    "cast": "Dominic McLaughlin, Arabella Stanton, Alastair Stout, Paapa Essiedu, Nick Frost, John Lithgow",
+    "rating": "7.9",
+    "release_date": "2026-12-25"
   }
 ]
